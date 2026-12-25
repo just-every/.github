@@ -13,7 +13,7 @@
 
 ## Pick your replacement.
 
-Fourteen products so far, each one an alternative to software you're probably paying for.
+[47 products so far](https://justevery.com/open-source/?utm_source=github&utm_campaign=profile), each one an alternative to software you're probably paying for. Here are fourteen of them.
 
 <p align="center">
 <a href="https://github.com/just-every/run-uptime"><img src="https://raw.githubusercontent.com/just-every/.github/main/profile/assets/cards/uptime.webp" width="276" alt="Uptime: monitoring, alternative to Pingdom. Alerts you only when a failure is confirmed."></a>
